@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="CREATIX is a Technology and Engineering Academy in Tanta, Seberbay. Beginner friendly courses for students in Scratch, C++, Python Programming, Front End Development, Backend Development, and AutoCAD." />
+  <meta name="keywords"
+    content="technology academy, engineering training, Scratch programming, C++ programming, Python programming, front end development, backend development, AutoCAD, Tanta, Seberbay, student courses" />
+  <meta property="og:title" content="CREATIX | Technology and Engineering Academy" />
+  <meta property="og:description"
+    content="Learn. Design. Build. Practical programming and engineering courses for beginners and students." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>CREATIX | Technology and Engineering Academy</title>
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%239B4DFF'/><text x='50%25' y='58%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700' font-size='14'>C</text></svg>" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ======================================================
+       NAVIGATION
+       ====================================================== -->
+  <header>
+    <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo" aria-label="CREATIX Technology and Engineering Academy">
+          <span class="brand-lockup">
+            <svg class="brand-emblem" width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="1" y="1" width="34" height="34" rx="9" fill="#181818" stroke="rgba(155, 77, 255, 0.55)" stroke-width="1.5"/>
+              <path d="M23.5 11.5C22.1 10.2 20.2 9.5 18.1 9.5C13.4 9.5 9.8 13.1 9.8 18C9.8 22.9 13.4 26.5 18.1 26.5C20.3 26.5 22.2 25.7 23.6 24.4" stroke="#9B4DFF" stroke-width="3" stroke-linecap="round"/>
+              <path d="M20.5 15.2L26.2 18L20.5 20.8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">CREA<span class="brand-accent">TIX</span></span>
+              <span class="brand-sub">Learn. Design. Build.</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Site sections">
+          <a href="#hero" class="nav-active">Home</a>
+          <a href="#courses">Courses</a>
+          <a href="#about">About us</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <a href="#apply" class="btn btn-pill-nav" id="nav-apply-btn">Apply now <span class="btn-arrow">&rarr;</span></a>
+        </div>
+
+        <button class="nav-hamburger" id="nav-hamburger" aria-controls="nav-mobile" aria-expanded="false"
+          aria-label="Open navigation menu" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile full-height navigation -->
+    <div class="nav-mobile" id="nav-mobile" role="dialog" aria-label="Mobile navigation">
+      <a href="#hero">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <div class="nav-mobile-cta">
+        <a href="#apply" class="btn btn-pill-nav btn-lg">Apply now <span class="btn-arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================================================
+         HERO (Living Multi-Layer Motion)
+         ====================================================== -->
+    <section id="hero" class="hero" aria-label="Hero">
+      <!-- Interactive particle constellation + drifting grid + cursor spotlight -->
+      <canvas id="hero-constellation" class="hero-constellation" aria-hidden="true"></canvas>
+      <div class="hero-grid-drift" aria-hidden="true"></div>
+      <div class="hero-spotlight" id="hero-spotlight" aria-hidden="true"></div>
+
+      <!-- Rotating 3D wireframe geometry -->
+      <div class="hero-wireframe-3d" aria-hidden="true">
+        <div class="wf-cube">
+          <span class="wf-face wf-front"></span>
+          <span class="wf-face wf-back"></span>
+          <span class="wf-face wf-right"></span>
+          <span class="wf-face wf-left"></span>
+          <span class="wf-face wf-top"></span>
+          <span class="wf-face wf-bottom"></span>
+        </div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-stagger-1">
+            <span class="hero-eyebrow-pill">
+              <svg width="8" height="8" viewBox="0 0 8 8" fill="none" aria-hidden="true">
+                <circle cx="4" cy="4" r="4" fill="#9B4DFF"/>
+              </svg>
+              Tanta, Seberbay &middot; Open enrollment
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-line"><span class="hero-line-inner hero-line-1">Turn ideas into</span></span>
+            <span class="hero-line"><span class="hero-line-inner hero-line-2 accent">real world skills.</span></span>
+          </h1>
+
+          <p class="hero-subtitle hero-stagger-3">
+            A technology and engineering academy for beginners and students. Learn practical coding and CAD tools, build real projects, and graduate with a certificate.
+          </p>
+
+          <div class="hero-actions hero-stagger-4">
+            <a href="#courses" class="btn btn-primary btn-lg" id="hero-explore-btn">Explore courses <span class="btn-arrow">&rarr;</span></a>
+            <a href="#apply" class="hero-secondary-link" id="hero-apply-btn">Apply for a seat</a>
+          </div>
+
+          <div class="hero-proof hero-stagger-5">
+            <div class="hero-proof-item">
+              <span class="hero-proof-val">6 Tracks</span>
+              <span class="hero-proof-lbl">Tech and engineering</span>
+            </div>
+            <div class="hero-proof-item">
+              <span class="hero-proof-val">Hands on</span>
+              <span class="hero-proof-lbl">Project based learning</span>
+            </div>
+            <div class="hero-proof-item">
+              <span class="hero-proof-val">Certificate</span>
+              <span class="hero-proof-lbl">Upon completion</span>
+            </div>
+            <div class="hero-proof-item">
+              <span class="hero-proof-val">Beginner</span>
+              <span class="hero-proof-lbl">Zero experience needed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-stagger-visual" role="region" aria-label="CREATIX course preview">
+          <!-- Precision technical blueprint grid -->
+          <svg class="hero-blueprint" viewBox="0 0 560 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <pattern id="hero-grid-pattern" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="560" height="520" fill="url(#hero-grid-pattern)"/>
+            <path class="bp-line" d="M24 24 H536 V496 H24 Z" stroke="rgba(155,77,255,0.22)" stroke-width="1" stroke-dasharray="1984" stroke-dashoffset="1984"/>
+            <path class="bp-line bp-line-d2" d="M24 88 H536 M24 432 H536" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="1024" stroke-dashoffset="1024"/>
+            <circle cx="24" cy="24" r="3" fill="#9B4DFF"/>
+            <circle cx="536" cy="24" r="3" fill="#9B4DFF"/>
+            <circle cx="24" cy="496" r="3" fill="#9B4DFF"/>
+            <circle cx="536" cy="496" r="3" fill="#9B4DFF"/>
+          </svg>
+
+          <!-- Interactive floating technical fragments (desktop) -->
+          <div class="hero-frag hero-frag-top" id="hero-frag-top" aria-hidden="true">
+            <span class="frag-dot"></span>
+            <span class="frag-mono" id="hero-frag-label">TRACK 01 / PYTHON</span>
+          </div>
+
+          <div class="hero-frag hero-frag-side" id="hero-frag-side" aria-hidden="true">
+            <span class="frag-mono">SYS // 60FPS</span>
+          </div>
+
+          <div class="hero-frag hero-frag-bottom" id="hero-frag-bottom" aria-hidden="true">
+            <span class="frag-mono" id="hero-frag-metric">OUTCOME: REAL PROJECT</span>
+          </div>
+
+          <div class="hero-workspace">
+            <div class="hw-header">
+              <div class="hw-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="hw-title">creatix.academy / Tanta, Seberbay</span>
+              <span class="hw-badge">Beginners &amp; students</span>
+            </div>
+
+            <div class="hw-tracks">
+              <div class="hw-track-label">Select a track</div>
+              <div class="hw-tabs" role="tablist" aria-label="Course track previews">
+                <button class="hw-tab active" type="button" role="tab" aria-selected="true" data-track="python">Python</button>
+                <button class="hw-tab" type="button" role="tab" aria-selected="false" data-track="cpp">C++</button>
+                <button class="hw-tab" type="button" role="tab" aria-selected="false" data-track="frontend">Front End</button>
+                <button class="hw-tab" type="button" role="tab" aria-selected="false" data-track="backend">Backend</button>
+                <button class="hw-tab" type="button" role="tab" aria-selected="false" data-track="autocad">AutoCAD</button>
+                <button class="hw-tab" type="button" role="tab" aria-selected="false" data-track="scratch">Scratch</button>
+              </div>
+            </div>
+
+            <div class="hw-code-panel">
+              <div class="hw-code-meta">
+                <div class="hw-file-row">
+                  <svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" style="color:#B47CFF" aria-hidden="true">
+                    <path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/>
+                  </svg>
+                  <span class="hw-file" id="hw-file-name">student_project.py</span>
+                </div>
+                <span class="hw-level" id="hw-track-level">Beginner friendly</span>
+              </div>
+              <pre class="hw-code" id="hw-code-content"><code><span class="c-kw">def</span> <span class="c-fn">build_skill</span>(student, track=<span class="c-str">"Python"</span>):
+    steps = [<span class="c-str">"Syntax &amp; Logic"</span>, <span class="c-str">"Data Structures"</span>, <span class="c-str">"Real Project"</span>]
+    <span class="c-kw">for</span> step <span class="c-kw">in</span> steps:
+        student.practice(step)
+    <span class="c-kw">return</span> <span class="c-str">f"{student.name} is ready to build!"</span></code></pre>
+            </div>
+
+            <div class="hw-preview">
+              <img src="./images/python-visual.png" id="hw-course-img" alt="Python course visual" width="600" height="300" loading="lazy" />
+            </div>
+
+            <div class="hw-stats">
+              <div class="hw-stat">
+                <span class="hw-stat-val">6</span>
+                <span class="hw-stat-lbl">Course tracks</span>
+              </div>
+              <div class="hw-stat">
+                <span class="hw-stat-val">Tanta</span>
+                <span class="hw-stat-lbl">Seberbay</span>
+              </div>
+              <div class="hw-stat">
+                <span class="hw-stat-val">Guided</span>
+                <span class="hw-stat-lbl">Free consultation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         SIGNATURE MOTION STAGE — LEARN -> DESIGN -> BUILD
+         ====================================================== -->
+    <section id="signature-process" class="signature-stage" aria-labelledby="sig-heading">
+      <div class="container">
+        <div class="sig-grid">
+          <div class="sig-left">
+            <span class="eyebrow reveal">The CREATIX system</span>
+            <h2 id="sig-heading" class="section-title reveal reveal-d1">
+              From first concept<br>to working project.
+            </h2>
+            <p class="section-desc reveal reveal-d2">
+              Every course follows a structured progression so beginners move from understanding core logic to building real deliverables.
+            </p>
+
+            <div class="sig-steps reveal reveal-d3" role="tablist" aria-label="Learning progression stages">
+              <button type="button" class="sig-step active" role="tab" aria-selected="true" data-stage="learn">
+                <span class="sig-step-num">01</span>
+                <div class="sig-step-body">
+                  <span class="sig-step-title">Learn</span>
+                  <span class="sig-step-desc">Master core syntax, engineering logic, and foundational concepts step by step.</span>
+                </div>
+              </button>
+
+              <button type="button" class="sig-step" role="tab" aria-selected="false" data-stage="design">
+                <span class="sig-step-num">02</span>
+                <div class="sig-step-body">
+                  <span class="sig-step-title">Design</span>
+                  <span class="sig-step-desc">Structure clean layouts, technical CAD drawings, and modular system blueprints.</span>
+                </div>
+              </button>
+
+              <button type="button" class="sig-step" role="tab" aria-selected="false" data-stage="build">
+                <span class="sig-step-num">03</span>
+                <div class="sig-step-body">
+                  <span class="sig-step-title">Build</span>
+                  <span class="sig-step-desc">Assemble tested code, responsive interfaces, or print ready drawings you can present.</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="sig-right reveal reveal-d2">
+            <div class="sig-canvas" id="sig-canvas" data-active-stage="learn">
+              <div class="sig-canvas-bar">
+                <span class="sig-canvas-tag" id="sig-stage-tag">STAGE 01 / FOUNDATIONS</span>
+                <span class="sig-canvas-status" id="sig-stage-status">Initializing logic</span>
+              </div>
+
+              <div class="sig-visual-frame">
+                <svg class="sig-svg" viewBox="0 0 480 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <pattern id="sig-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <circle cx="1" cy="1" r="1" fill="rgba(255,255,255,0.09)"/>
+                    </pattern>
+                  </defs>
+                  <rect width="480" height="340" fill="url(#sig-dots)"/>
+
+                  <!-- STAGE 1: LEARN (Node Matrix & Syntax) -->
+                  <g class="sig-layer sig-layer-learn">
+                    <rect x="44" y="54" width="120" height="52" rx="8" fill="#1F1F1F" stroke="#9B4DFF" stroke-width="1.5"/>
+                    <text x="62" y="84" fill="#FFFFFF" font-family="monospace" font-size="12">01.syntax()</text>
+                    <rect x="180" y="144" width="120" height="52" rx="8" fill="#1F1F1F" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+                    <text x="198" y="174" fill="#E4E4E7" font-family="monospace" font-size="12">02.logic()</text>
+                    <rect x="316" y="234" width="120" height="52" rx="8" fill="#1F1F1F" stroke="#B47CFF" stroke-width="1.5"/>
+                    <text x="334" y="264" fill="#FFFFFF" font-family="monospace" font-size="12">03.solve()</text>
+                    <path class="sig-draw" d="M164 80 H240 V144" stroke="#9B4DFF" stroke-width="1.5" stroke-dasharray="140"/>
+                    <path class="sig-draw" d="M300 170 H376 V234" stroke="#B47CFF" stroke-width="1.5" stroke-dasharray="140"/>
+                    <circle cx="240" cy="80" r="4" fill="#9B4DFF"/>
+                    <circle cx="376" cy="170" r="4" fill="#B47CFF"/>
+                  </g>
+
+                  <!-- STAGE 2: DESIGN (CAD Blueprint & Wireframe) -->
+                  <g class="sig-layer sig-layer-design">
+                    <rect x="64" y="48" width="352" height="244" rx="10" stroke="rgba(255,255,255,0.2)" stroke-width="1.2" stroke-dasharray="6 4"/>
+                    <line x1="64" y1="96" x2="416" y2="96" stroke="rgba(155,77,255,0.45)" stroke-width="1.2"/>
+                    <line x1="184" y1="96" x2="184" y2="292" stroke="rgba(155,77,255,0.35)" stroke-width="1.2"/>
+                    <rect x="208" y="120" width="184" height="72" rx="6" fill="#1F1F1F" stroke="#9B4DFF" stroke-width="1.5"/>
+                    <rect x="208" y="208" width="84" height="60" rx="6" fill="#1F1F1F" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                    <rect x="308" y="208" width="84" height="60" rx="6" fill="#1F1F1F" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                    <circle cx="124" cy="170" r="32" stroke="#B47CFF" stroke-width="1.5" fill="rgba(155,77,255,0.08)"/>
+                    <path d="M104 170 H144 M124 150 V190" stroke="#9B4DFF" stroke-width="1.2"/>
+                    <text x="80" y="76" fill="#B47CFF" font-family="monospace" font-size="11">CAD_GRID // 1:1 SCALE</text>
+                  </g>
+
+                  <!-- STAGE 3: BUILD (Assembled Working System) -->
+                  <g class="sig-layer sig-layer-build">
+                    <rect x="56" y="48" width="368" height="244" rx="12" fill="#181818" stroke="#9B4DFF" stroke-width="1.8"/>
+                    <rect x="76" y="68" width="328" height="36" rx="6" fill="#1F1F1F" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                    <circle cx="94" cy="86" r="4" fill="#28C840"/>
+                    <text x="110" y="90" fill="#FFFFFF" font-family="monospace" font-size="11">BUILD COMPLETE // READY TO SHIP</text>
+                    <rect x="76" y="120" width="156" height="150" rx="8" fill="#1F1F1F" stroke="rgba(155,77,255,0.45)" stroke-width="1.2"/>
+                    <rect x="248" y="120" width="156" height="68" rx="8" fill="#1F1F1F" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+                    <rect x="248" y="202" width="156" height="68" rx="8" fill="rgba(155,77,255,0.16)" stroke="#B47CFF" stroke-width="1.5"/>
+                    <text x="94" y="150" fill="#B47CFF" font-family="monospace" font-size="11">MODULE_CORE</text>
+                    <path d="M94 176 H204 M94 196 H184 M94 216 H212" stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-linecap="round"/>
+                    <text x="266" y="158" fill="#E4E4E7" font-family="monospace" font-size="11">TESTS: PASSED</text>
+                    <text x="266" y="240" fill="#FFFFFF" font-family="monospace" font-size="11">DEPLOY: LIVE</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         COURSES
+         ====================================================== -->
+    <section id="courses" class="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="courses-header-row">
+          <div class="courses-header">
+            <span class="eyebrow reveal">Training programs</span>
+            <h2 id="courses-heading" class="section-title reveal reveal-d1">
+              Build skills that<br>move you forward.
+            </h2>
+            <p class="section-desc reveal reveal-d2">
+              Start from the fundamentals, practice through real exercises, and finish with portfolio projects.
+            </p>
+          </div>
+
+          <div class="course-filters reveal reveal-d2" role="tablist" aria-label="Filter courses by category">
+            <button class="course-filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All tracks</button>
+            <button class="course-filter-btn" type="button" role="tab" aria-selected="false" data-filter="programming">Programming</button>
+            <button class="course-filter-btn" type="button" role="tab" aria-selected="false" data-filter="web">Web development</button>
+            <button class="course-filter-btn" type="button" role="tab" aria-selected="false" data-filter="engineering">Engineering</button>
+          </div>
+        </div>
+
+        <!-- Interactive Active Track Spotlight -->
+        <div class="course-spotlight reveal" id="course-spotlight" aria-live="polite">
+          <div class="cs-visual">
+            <img src="./images/cpp-visual.png" id="cs-img" alt="Fundamentals of C++ preview" width="600" height="300" />
+            <span class="cs-badge" id="cs-badge">01 / Programming</span>
+          </div>
+          <div class="cs-body">
+            <div class="cs-meta">
+              <span class="cs-level" id="cs-level">Beginner friendly</span>
+              <span class="cs-live-dot" aria-hidden="true"></span>
+            </div>
+            <h3 class="cs-title" id="cs-title">Fundamentals of C++</h3>
+            <p class="cs-desc" id="cs-desc">
+              Build a strong programming foundation, develop logical thinking, and learn core problem solving skills.
+            </p>
+            <div class="cs-chips" id="cs-chips">
+              <span class="cs-chip">Beginner friendly learning path</span>
+              <span class="cs-chip">Programming fundamentals</span>
+              <span class="cs-chip">Logical thinking and problem solving</span>
+              <span class="cs-chip">Object oriented programming</span>
+              <span class="cs-chip">Practical exercises and projects</span>
+            </div>
+            <div class="cs-actions">
+              <a href="#apply" class="btn btn-primary" id="cs-apply-btn">Apply for Fundamentals of C++ <span class="btn-arrow">&rarr;</span></a>
+              <span class="cs-hint">Click any track card below to inspect</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="courses-grid">
+          <!-- 01 C++ -->
+          <article class="course-card reveal" data-category="programming" aria-labelledby="course-cpp-title">
+            <div class="course-visual">
+              <img src="./images/cpp-visual.png" alt="Fundamentals of C++ programming visual with geometric nodes" loading="lazy" width="600" height="300" />
+              <span class="course-num">01</span>
+              <span class="course-level-tag">Beginner friendly</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Programming</p>
+              <h3 class="course-title" id="course-cpp-title">Fundamentals of C++</h3>
+              <p class="course-desc">
+                Build a strong programming foundation, develop logical thinking, and learn core problem solving skills.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Beginner friendly learning path</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Programming fundamentals</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Logical thinking and problem solving</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Object oriented programming</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Practical exercises and projects</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-cpp-cta" aria-label="Apply for Fundamentals of C++">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Front End -->
+          <article class="course-card reveal reveal-d1" data-category="web" aria-labelledby="course-fe-title">
+            <div class="course-visual">
+              <img src="./images/frontend-visual.png" alt="Front End Development modern interfaces with HTML5, CSS3, JavaScript, and React" loading="lazy" width="600" height="300" />
+              <span class="course-num">02</span>
+              <span class="course-level-tag">Web track</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Web development</p>
+              <h3 class="course-title" id="course-fe-title">Front End Development</h3>
+              <p class="course-desc">
+                Turn designs into responsive, interactive websites using HTML, CSS, JavaScript, Bootstrap, and React.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>HTML and CSS</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>JavaScript</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Bootstrap</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>React</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Practical final project</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-fe-cta" aria-label="Apply for Front End Development">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 AutoCAD -->
+          <article class="course-card reveal reveal-d2" data-category="engineering" aria-labelledby="course-cad-title">
+            <div class="course-visual">
+              <img src="./images/autocad-visual.png" alt="AutoCAD and engineering isometric wireframe architecture drafting tools" loading="lazy" width="600" height="300" />
+              <span class="course-num">03</span>
+              <span class="course-level-tag">CAD track</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Engineering</p>
+              <h3 class="course-title" id="course-cad-title">AutoCAD &amp; Engineering Tools</h3>
+              <p class="course-desc">
+                Develop precise technical drawing skills and learn digital drafting workflows for engineering projects.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Technical drawing</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>AutoCAD fundamentals</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Engineering software training</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Practical drafting exercises</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-cad-cta" aria-label="Apply for AutoCAD and Engineering Tools">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Python -->
+          <article class="course-card reveal" data-category="programming" aria-labelledby="course-py-title">
+            <div class="course-visual">
+              <img src="./images/python-visual.png" alt="Python Programming dark studio visual with Python emblem and code editor" loading="lazy" width="600" height="300" />
+              <span class="course-num">04</span>
+              <span class="course-level-tag">Beginner friendly</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Programming</p>
+              <h3 class="course-title" id="course-py-title">Python Programming</h3>
+              <p class="course-desc">
+                Start coding with clean, readable Python syntax and build practical scripts and beginner projects.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Python basics and syntax</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Data types and structures</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Functions and modules</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>File handling and automation</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Beginner friendly projects</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-py-cta" aria-label="Apply for Python Programming">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Backend -->
+          <article class="course-card reveal reveal-d1" data-category="web" aria-labelledby="course-be-title">
+            <div class="course-visual">
+              <img src="./images/backend-visual.png" alt="Backend Development visual with servers, APIs, and database nodes" loading="lazy" width="600" height="300" />
+              <span class="course-num">05</span>
+              <span class="course-level-tag">Web track</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Web development</p>
+              <h3 class="course-title" id="course-be-title">Backend Development</h3>
+              <p class="course-desc">
+                Learn how servers, databases, and APIs work behind the scenes to power modern web applications.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Server side programming</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Databases and SQL</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>APIs and REST architecture</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Authentication and security</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Full stack final project</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-be-cta" aria-label="Apply for Backend Development">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 Scratch -->
+          <article class="course-card reveal reveal-d2" data-category="programming" aria-labelledby="course-scratch-title">
+            <div class="course-visual">
+              <img src="./images/scratch-visual.png" alt="Scratch Programming visual with 3D interlocking coding blocks and game sprites" loading="lazy" width="600" height="300" />
+              <span class="course-num">06</span>
+              <span class="course-level-tag">First step</span>
+            </div>
+            <div class="course-body">
+              <p class="course-cat">Programming</p>
+              <h3 class="course-title" id="course-scratch-title">Scratch Programming</h3>
+              <p class="course-desc">
+                Master coding logic through visual block programming. Ideal for young learners building interactive games.
+              </p>
+              <ul class="course-highlights" aria-label="Course highlights">
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Visual block coding logic</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Loops, events and conditions</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Interactive animations and stories</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>2D game building fundamentals</span></li>
+                <li><svg class="check-icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Creative final showcase project</span></li>
+              </ul>
+              <div class="course-footer">
+                <a href="#apply" class="btn btn-course-pill" id="course-scratch-cta" aria-label="Apply for Scratch Programming">Apply for this track <span class="btn-arrow">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         CINEMATIC SCROLL PIPELINE
+         Ideas -> Code -> Design -> Engineering -> Real Projects
+         ====================================================== -->
+    <section id="cinematic-pipeline" class="cine-pipeline" aria-label="From ideas to real projects">
+      <div class="cine-sticky">
+        <div class="container cine-container">
+          <div class="cine-header">
+            <span class="eyebrow">Scroll transformation</span>
+            <h2 class="section-title">How ideas become real projects.</h2>
+          </div>
+
+          <div class="cine-progress-track" aria-hidden="true">
+            <div class="cine-progress-fill" id="cine-progress-fill"></div>
+          </div>
+
+          <div class="cine-nodes" id="cine-nodes">
+            <div class="cine-node active" data-step="0">
+              <span class="cine-node-num">01</span>
+              <span class="cine-node-label">Ideas</span>
+            </div>
+            <div class="cine-node" data-step="1">
+              <span class="cine-node-num">02</span>
+              <span class="cine-node-label">Code</span>
+            </div>
+            <div class="cine-node" data-step="2">
+              <span class="cine-node-num">03</span>
+              <span class="cine-node-label">Design</span>
+            </div>
+            <div class="cine-node" data-step="3">
+              <span class="cine-node-num">04</span>
+              <span class="cine-node-label">Engineering</span>
+            </div>
+            <div class="cine-node" data-step="4">
+              <span class="cine-node-num">05</span>
+              <span class="cine-node-label">Real projects</span>
+            </div>
+          </div>
+
+          <div class="cine-stage" id="cine-stage">
+            <div class="cine-stage-meta">
+              <span class="cine-stage-code" id="cine-stage-code">01 // SPARK &amp; LOGIC</span>
+              <span class="cine-stage-caption" id="cine-stage-caption">Raw concepts enter structured problem solving</span>
+            </div>
+            <svg class="cine-svg" viewBox="0 0 800 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <pattern id="cine-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="800" height="240" fill="url(#cine-grid)"/>
+              <!-- Connecting spine -->
+              <line x1="80" y1="120" x2="720" y2="120" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+              <line id="cine-svg-line" x1="80" y1="120" x2="720" y2="120" stroke="#9B4DFF" stroke-width="2.5" stroke-dasharray="640" stroke-dashoffset="640"/>
+
+              <!-- Node 1: Ideas -->
+              <g id="cine-g-0" class="cine-group">
+                <circle cx="80" cy="120" r="24" fill="#181818" stroke="#9B4DFF" stroke-width="2"/>
+                <circle cx="80" cy="120" r="8" fill="#B47CFF"/>
+              </g>
+              <!-- Node 2: Code -->
+              <g id="cine-g-1" class="cine-group">
+                <rect x="210" y="92" width="60" height="56" rx="8" fill="#181818" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+                <text x="240" y="125" fill="#E4E4E7" font-family="monospace" font-size="14" text-anchor="middle">&lt;/&gt;</text>
+              </g>
+              <!-- Node 3: Design -->
+              <g id="cine-g-2" class="cine-group">
+                <polygon points="400,86 434,120 400,154 366,120" fill="#181818" stroke="#B47CFF" stroke-width="1.8"/>
+                <circle cx="400" cy="120" r="6" fill="#9B4DFF"/>
+              </g>
+              <!-- Node 4: Engineering -->
+              <g id="cine-g-3" class="cine-group">
+                <rect x="530" y="92" width="60" height="56" rx="8" fill="#181818" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+                <path d="M545 120 H575 M560 105 V135" stroke="#9B4DFF" stroke-width="2"/>
+              </g>
+              <!-- Node 5: Real Projects -->
+              <g id="cine-g-4" class="cine-group">
+                <rect x="684" y="84" width="72" height="72" rx="12" fill="rgba(155,77,255,0.16)" stroke="#9B4DFF" stroke-width="2"/>
+                <path d="M708 120 L718 130 L736 110" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         WHY CREATIX
+         ====================================================== -->
+    <section id="why-creatix" class="why-creatix" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why-header">
+          <div class="why-header-left">
+            <span class="eyebrow reveal">The CREATIX approach</span>
+            <h2 id="why-heading" class="section-title reveal reveal-d1">
+              More than learning.<br>A way to build.
+            </h2>
+          </div>
+          <div class="why-header-right">
+            <p class="reveal reveal-d2">
+              Meaningful learning happens when clear foundations meet hands on practice.
+            </p>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item reveal">
+            <div class="why-num" aria-hidden="true">01</div>
+            <div class="why-content">
+              <h3>Practical learning</h3>
+              <p>Understand concepts by applying them directly to exercises and real projects, not just slides on a screen.</p>
+            </div>
+          </div>
+
+          <div class="why-item reveal reveal-d1">
+            <div class="why-num" aria-hidden="true">02</div>
+            <div class="why-content">
+              <h3>Clear learning paths</h3>
+              <p>Move from core syntax and fundamentals toward complete projects in a structured, step by step order.</p>
+            </div>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-num" aria-hidden="true">03</div>
+            <div class="why-content">
+              <h3>Creative problem solving</h3>
+              <p>Approach technical challenges with structure and curiosity, building steady confidence with every session.</p>
+            </div>
+          </div>
+
+          <div class="why-item reveal reveal-d1">
+            <div class="why-num" aria-hidden="true">04</div>
+            <div class="why-content">
+              <h3>Project focused outcomes</h3>
+              <p>Connect every topic with portfolio ready work so you graduate with projects you can demonstrate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         ABOUT
+         ====================================================== -->
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <span class="eyebrow reveal">Who we are</span>
+            <h2 id="about-heading" class="section-title reveal reveal-d1">
+              Where technology<br>meets creativity.
+            </h2>
+            <p class="reveal reveal-d2">
+              CREATIX is a Technology and Engineering Academy in Tanta, Seberbay where practical training and creative thinking come together to turn ideas into real projects.
+            </p>
+
+            <div class="about-pillars reveal reveal-d3">
+              <div class="pillar">
+                <span class="pillar-label">Learn</span>
+                <p>Build strong technical foundations that support every language or tool you pick up next.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-label">Design</span>
+                <p>Approach digital interfaces and technical drawings with clarity, precision, and intention.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-label">Build</span>
+                <p>Apply skills to practical exercises, guided builds, and real challenges that matter.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual reveal reveal-d2">
+            <div class="about-svg-card">
+              <div class="asvc-stats">
+                <div class="asvc-stat">
+                  <span class="asvc-val">6</span>
+                  <span class="asvc-lbl">Courses</span>
+                </div>
+                <div class="asvc-stat">
+                  <span class="asvc-val">100%</span>
+                  <span class="asvc-lbl">Hands on</span>
+                </div>
+                <div class="asvc-stat">
+                  <span class="asvc-val">&#x2713;</span>
+                  <span class="asvc-lbl">Certificate</span>
+                </div>
+              </div>
+
+              <div class="asvc-illustration" aria-hidden="true">
+                <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <pattern id="dot-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <circle cx="1" cy="1" r="1" fill="rgba(155,77,255,0.22)"/>
+                    </pattern>
+                  </defs>
+                  <rect width="400" height="300" fill="url(#dot-grid)"/>
+                  <line x1="0" y1="80" x2="400" y2="80" stroke="rgba(155,77,255,0.2)" stroke-width="1"/>
+                  <line x1="0" y1="150" x2="400" y2="150" stroke="rgba(155,77,255,0.35)" stroke-width="1.5"/>
+                  <line x1="0" y1="220" x2="400" y2="220" stroke="rgba(155,77,255,0.2)" stroke-width="1"/>
+                  <line x1="100" y1="0" x2="100" y2="300" stroke="rgba(155,77,255,0.14)" stroke-width="1"/>
+                  <line x1="200" y1="0" x2="200" y2="300" stroke="rgba(155,77,255,0.24)" stroke-width="1"/>
+                  <line x1="300" y1="0" x2="300" y2="300" stroke="rgba(155,77,255,0.14)" stroke-width="1"/>
+                  <circle cx="100" cy="80" r="4" fill="#9B4DFF"/>
+                  <circle cx="200" cy="150" r="6" fill="#9B4DFF"/>
+                  <circle cx="300" cy="80" r="4" fill="#B47CFF"/>
+                  <circle cx="100" cy="220" r="4" fill="#B47CFF"/>
+                  <circle cx="300" cy="220" r="4" fill="#9B4DFF"/>
+                  <path d="M100 80 L200 150 M300 80 L200 150 M100 220 L200 150 M300 220 L200 150" stroke="#9B4DFF" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+                  <circle cx="200" cy="150" r="32" stroke="#9B4DFF" stroke-width="1" stroke-opacity="0.5" fill="rgba(155,77,255,0.08)"/>
+                  <circle cx="200" cy="150" r="18" stroke="#B47CFF" stroke-width="1.5" stroke-opacity="0.85" fill="rgba(155,77,255,0.16)"/>
+                  <text x="200" y="154" font-family="monospace" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="1">CRX</text>
+                  <path d="M20 20 L20 36 M20 20 L36 20 M380 20 L380 36 M380 20 L364 20 M20 280 L20 264 M20 280 L36 280 M380 280 L380 264 M380 280 L364 280" stroke="#9B4DFF" stroke-width="2" stroke-opacity="0.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="asvc-badges">
+                <span class="asvc-badge">Technology</span>
+                <span class="asvc-badge">Engineering</span>
+                <span class="asvc-badge">Creativity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         PROJECT SHOWCASE (Composed Empty State)
+         ====================================================== -->
+    <section id="showcase" class="showcase" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="showcase-header">
+          <h2 id="showcase-heading" class="section-title reveal">Ideas, made tangible.</h2>
+        </div>
+
+        <div class="showcase-placeholder reveal reveal-d1">
+          <div class="showcase-icon" aria-hidden="true">
+            <svg viewBox="0 0 256 256" fill="currentColor" style="color:#B47CFF">
+              <path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V88H40V56ZM40,104H88v96H40Zm176,96H104V104H216v96Z"/>
+            </svg>
+          </div>
+          <h3>Portfolio coming soon</h3>
+          <p>
+            Selected student builds, websites, technical drawings, and engineering deliverables are being curated and will appear here soon.
+          </p>
+          <a href="#apply" class="btn btn-secondary">Start your own project <span class="btn-arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         TAGLINE REVEAL (Mandatory B11)
+         ====================================================== -->
+    <section class="tagline-reveal" aria-label="Academy mission statement">
+      <div class="container">
+        <div class="tagline-reveal-inner">
+          <div class="tagline-reveal-eyebrow">
+            <span class="eyebrow">Built for beginners and students</span>
+          </div>
+          <p class="tagline-reveal-text" id="tagline-reveal-text">
+            Learn real programming and engineering tools, build practical projects from scratch, and graduate with skills you can actually show.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         FAQ
+         ====================================================== -->
+    <section id="faq" class="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow reveal">Got questions?</span>
+          <h2 id="faq-heading" class="section-title reveal reveal-d1">
+            Frequently asked<br>questions.
+          </h2>
+          <p class="section-desc reveal reveal-d2">
+            Everything beginners and students need to know before starting their learning journey with CREATIX.
+          </p>
+        </div>
+
+        <div class="faq-list reveal reveal-d1">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do I need prior programming experience to join?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Not at all. Our courses, including Scratch, C++, Python, Front End, Backend, and AutoCAD, are structured specifically for beginners and students starting from zero.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Who are CREATIX courses designed for?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>We focus on beginners and school or university students who want clear explanations, hands on guidance, and practical projects instead of overwhelming theory.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What do I need to get started?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>All you need is a laptop and the motivation to learn. We guide you through installing every required tool and setting up your workspace step by step.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Will I build real projects and receive a certificate?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Yes. Every course includes practical exercises and a final project you can add to your portfolio, plus a CREATIX completion certificate upon finishing.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can I take more than one course?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Yes. Many students combine courses, such as starting with C++ or Python fundamentals and then moving into Front End or Backend Development. Reach out and we will help you pick the right path.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Where are you located and how can I register?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>We are located in Tanta, Seberbay. You can apply directly through the form below, message us on WhatsApp at 01554182017, or reach us on Facebook.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         APPLICATION FORM
+         ====================================================== -->
+    <section id="apply" class="apply" aria-labelledby="apply-heading">
+      <div class="container">
+        <div class="apply-grid">
+          <div class="apply-content">
+            <span class="eyebrow reveal">Take the first step</span>
+            <h2 id="apply-heading" class="section-title reveal reveal-d1">
+              Your next chapter<br>starts here.
+            </h2>
+            <p class="reveal reveal-d2">
+              Tell us what you want to learn, and our team will contact you with schedule details and next steps.
+            </p>
+            <p class="apply-note reveal reveal-d3">
+              Submitting this form is an expression of interest only and requires no payment or commitment. Your details are used solely to contact you about CREATIX courses and services.
+            </p>
+          </div>
+
+          <div class="form-card reveal reveal-d1">
+            <div id="form-success" class="form-success" role="alert" aria-live="polite">
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 256 256" fill="currentColor" style="color:#4ADE80">
+                  <path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/>
+                </svg>
+              </div>
+              <h3>Application received</h3>
+              <p>Thank you for applying to CREATIX. Our team will reach out shortly with the next steps.</p>
+            </div>
+
+            <div id="form-submit-error" class="form-submit-error" role="alert" aria-live="assertive">
+              Submission failed. Please try again or message us directly on WhatsApp.
+            </div>
+
+            <div id="form-inner">
+              <form id="apply-form" novalidate aria-label="Course application form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="full-name" name="fullName" autocomplete="name" required aria-required="true"
+                      placeholder="Your full name" />
+                    <span class="form-error" role="alert" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone">Phone / WhatsApp <span aria-hidden="true">*</span></label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-required="true"
+                      placeholder="0155 418 2017" />
+                    <span class="form-error" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="course">Course of interest <span aria-hidden="true">*</span></label>
+                  <select id="course" name="course" required aria-required="true">
+                    <option value="" disabled selected>Select a course</option>
+                    <option value="Scratch Programming">Scratch Programming</option>
+                    <option value="Fundamentals of C++">Fundamentals of C++</option>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Front End Development">Front End Development</option>
+                    <option value="Backend Development">Backend Development</option>
+                    <option value="AutoCAD & Engineering Tools">AutoCAD &amp; Engineering Tools</option>
+                    <option value="Other / Need Guidance">Other / Need guidance</option>
+                  </select>
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="experience">Experience level</label>
+                    <select id="experience" name="experience">
+                      <option value="" disabled selected>Select your level</option>
+                      <option value="Beginner">Beginner, starting from scratch</option>
+                      <option value="Some Experience">Some experience with basics</option>
+                      <option value="Continuing">Continuing to the next level</option>
+                      <option value="Not Sure Yet">Not sure yet</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="contact-method">Preferred contact</label>
+                    <select id="contact-method" name="contactMethod">
+                      <option value="" disabled selected>Select preference</option>
+                      <option value="WhatsApp">WhatsApp</option>
+                      <option value="Phone Call">Phone call</option>
+                      <option value="Email">Email</option>
+                      <option value="No Preference">No preference</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Additional message <span style="color:var(--clr-grey);font-weight:400;">(optional)</span></label>
+                  <textarea id="message" name="message" placeholder="Anything else you would like us to know"
+                    aria-label="Additional message (optional)"></textarea>
+                </div>
+
+                <p class="form-consent">
+                  By submitting this form, you agree that CREATIX may contact you regarding your enquiry. Your information will not be shared with third parties.
+                </p>
+
+                <button type="submit" id="form-submit" class="btn btn-primary form-submit">
+                  Submit application
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         CONTACT
+         ====================================================== -->
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-content">
+            <span class="eyebrow reveal">Get in touch</span>
+            <h2 id="contact-heading" class="section-title reveal reveal-d1">Let us start a<br>conversation.</h2>
+
+            <div class="contact-links">
+              <a href="#" class="contact-link reveal reveal-d1" data-whatsapp="general" id="contact-whatsapp"
+                aria-label="Contact CREATIX on WhatsApp">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="#B47CFF" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20.52 3.48A11.95 11.95 0 0012 0C5.37 0 0 5.37 0 12a11.9 11.9 0 001.64 6.07L0 24l6.13-1.61A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.21-3.48-8.52zM12 22a9.94 9.94 0 01-5.07-1.38l-.36-.22-3.77.99 1-3.66-.23-.38A9.94 9.94 0 012 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10zm5.47-7.4c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                  </svg>
+                </span>
+                <div class="contact-link-info">
+                  <p class="contact-link-label">WhatsApp</p>
+                  <p class="contact-link-value">+20 155 418 2017</p>
+                </div>
+                <span class="contact-link-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://www.facebook.com/share/1EQ1LTvYat/" class="contact-link reveal reveal-d2" target="_blank"
+                rel="noopener noreferrer" id="contact-facebook" aria-label="Follow CREATIX on Facebook">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="#B47CFF" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.5h-2.79V24C19.62 23.1 24 18.1 24 12.07z"/>
+                  </svg>
+                </span>
+                <div class="contact-link-info">
+                  <p class="contact-link-label">Facebook</p>
+                  <p class="contact-link-value">CREATIX on Facebook</p>
+                </div>
+                <span class="contact-link-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=7kkq3qq"
+                class="contact-link reveal reveal-d3" target="_blank" rel="noopener noreferrer" id="contact-instagram"
+                aria-label="Follow CREATIX on Instagram">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="#B47CFF" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85 0 3.2-.01 3.58-.07 4.85-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12c0-3.2.01-3.58.07-4.85C2.38 3.86 3.9 2.31 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.7.07 7.05.01 8.33 0 8.74 0 12c0 3.26.01 3.67.07 4.95.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24c3.26 0 3.67-.01 4.95-.07 4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95 0-3.26-.01-3.67-.07-4.95C23.73 2.71 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32A6.16 6.16 0 0012 5.84zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.85a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/>
+                  </svg>
+                </span>
+                <div class="contact-link-info">
+                  <p class="contact-link-label">Instagram</p>
+                  <p class="contact-link-value">CREATIX on Instagram</p>
+                </div>
+                <span class="contact-link-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <div class="contact-link reveal reveal-d3" id="contact-location" aria-label="CREATIX location">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="currentColor" style="color:#B47CFF">
+                    <path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/>
+                  </svg>
+                </span>
+                <div class="contact-link-info">
+                  <p class="contact-link-label">Location</p>
+                  <p class="contact-link-value">Tanta, Seberbay</p>
+                </div>
+              </div>
+
+              <a href="mailto:hello@creatix.com" class="contact-link reveal reveal-d4" id="contact-email"
+                aria-label="Send CREATIX an email">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="currentColor" style="color:#B47CFF">
+                    <path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z"/>
+                  </svg>
+                </span>
+                <div class="contact-link-info">
+                  <p class="contact-link-label">Email</p>
+                  <p class="contact-link-value">hello@creatix.com</p>
+                </div>
+                <span class="contact-link-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-panel reveal reveal-d2">
+            <h3>Have a project in mind?</h3>
+            <p>
+              Whether you have a complete brief or an early idea, reach out and let us explore what we can build together.
+            </p>
+            <a href="#" class="btn btn-primary btn-lg" data-whatsapp="project" id="contact-project-cta">
+              Discuss your project <span class="btn-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">
+            <a href="#hero" class="nav-logo" aria-label="CREATIX Technology and Engineering Academy">
+              <span class="brand-lockup">
+                <svg class="brand-emblem" width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="1" y="1" width="34" height="34" rx="9" fill="#181818" stroke="rgba(155, 77, 255, 0.55)" stroke-width="1.5"/>
+                  <path d="M23.5 11.5C22.1 10.2 20.2 9.5 18.1 9.5C13.4 9.5 9.8 13.1 9.8 18C9.8 22.9 13.4 26.5 18.1 26.5C20.3 26.5 22.2 25.7 23.6 24.4" stroke="#9B4DFF" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M20.5 15.2L26.2 18L20.5 20.8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="brand-text">
+                  <span class="brand-name">CREA<span class="brand-accent">TIX</span></span>
+                  <span class="brand-sub">Learn. Design. Build.</span>
+                </span>
+              </span>
+            </a>
+          </div>
+          <p>A Technology and Engineering Academy where practical skills and creativity turn ideas into real projects.</p>
+          <p class="footer-tagline">Learn. Design. Build.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="#courses">Scratch Programming</a></li>
+            <li><a href="#courses">Fundamentals of C++</a></li>
+            <li><a href="#courses">Python Programming</a></li>
+            <li><a href="#courses">Front End Development</a></li>
+            <li><a href="#courses">Backend Development</a></li>
+            <li><a href="#courses">AutoCAD &amp; Engineering</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#" data-whatsapp="general">WhatsApp (01554182017)</a></li>
+            <li><a href="https://www.facebook.com/share/1EQ1LTvYat/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&amp;utm_medium=copy_link&amp;utm_content=7kkq3qq" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><span>Tanta, Seberbay</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> CREATIX Technology &amp; Engineering Academy. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <button type="button" id="open-privacy">Privacy policy</button>
+          <button type="button" id="open-terms">Terms</button>
+          <a href="#apply">Apply now</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy & Terms Modal (No dead # links — B9/B10) -->
+  <div class="legal-modal" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="legal-dialog">
+      <div class="legal-header">
+        <h3 id="legal-title">Privacy policy</h3>
+        <button type="button" class="legal-close" id="legal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="legal-body" id="legal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    var yearEl = document.getElementById('footer-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+  <script src="./main.js"></script>
+</body>
+
+</html>
